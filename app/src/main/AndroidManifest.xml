@@ -12,6 +12,12 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Clinics">
         <activity
+            android:name=".Ui.RegisterActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Ui.LoginActivity"
+            android:exported="false" />
+        <activity
             android:name=".MainActivity"
             android:exported="true">
             <intent-filter>

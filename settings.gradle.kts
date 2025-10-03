@@ -1,4 +1,8 @@
 pluginManagement {
+    plugins {
+        id("org.jetbrains.kotlin.android") version "2.2.20"
+        id("com.android.application") version "8.12.3" apply false
+    }
     repositories {
         google {
             content {

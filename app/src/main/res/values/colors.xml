@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <color name="blue_primary">#8FA9FF</color>    <!-- header / cards -->
+    <color name="blue_button">#9FB6FF</color>     <!-- button shade -->
+    <color name="bg_white">#FFFFFF</color>
+    <color name="text_primary">#1F2D4A</color>
 </resources>

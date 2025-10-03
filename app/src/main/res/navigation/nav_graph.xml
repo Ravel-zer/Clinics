@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <!-- Home -->
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.clinics.ui.HomeFragment"
+        android:label="Home" >
+        <!-- example action to schedule -->
+        <action
+            android:id="@+id/action_home_to_schedule"
+            app:destination="@id/scheduleFragment" />
+    </fragment>
+
+    <!-- Schedule -->
+    <fragment
+        android:id="@+id/scheduleFragment"
+        android:name="com.example.clinics.ui.ScheduleFragment"
+        android:label="Schedule" >
+        <action
+            android:id="@+id/action_schedule_to_profile"
+            app:destination="@id/profileFragment" />
+    </fragment>
+
+    <!-- Profile -->
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.clinics.Ui.ProfileFragment"
+        android:label="Profile" />
+</navigation>

@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Greeting -->
+    <TextView
+        android:id="@+id/tvGreeting"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hi, Elisa"
+        android:textSize="18sp"
+        android:textColor="@color/text_primary"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="24dp"/>
+
+    <!-- white rounded card overlay -->
+    <LinearLayout
+        android:id="@+id/cardTop"
+        android:orientation="horizontal"
+        android:layout_width="0dp"
+        android:layout_height="64dp"
+        android:background="@drawable/card_bg_white"
+        android:padding="12dp"
+        app:layout_constraintTop_toBottomOf="@id/tvGreeting"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="12dp"
+        android:elevation="6dp">
+
+        <!-- three small icon buttons (history, notify, doctor) -->
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:gravity="center">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="History" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:gravity="center">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Notify" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:gravity="center">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Doctor" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Section title -->
+    <TextView
+        android:id="@+id/tvSection"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Antrian"
+        android:layout_marginTop="16dp"
+        app:layout_constraintTop_toBottomOf="@id/cardTop"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <!-- symptoms input -->
+    <EditText
+        android:id="@+id/etSymptoms"
+        android:layout_width="0dp" android:layout_height="48dp"
+        android:hint="Masukkan keluhan singkat..."
+        app:layout_constraintTop_toBottomOf="@id/tvSection"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/rounded_edit" />
+
+    <!-- estimation pill -->
+    <TextView
+        android:id="@+id/tvEstimation"
+        android:layout_width="wrap_content" android:layout_height="40dp"
+        android:padding="8dp"
+        android:background="@drawable/rounded_button"
+        android:text="Estimasi Antrian 4 Menit..." android:gravity="center_vertical"
+        app:layout_constraintTop_toBottomOf="@id/etSymptoms"
+        app:layout_constraintStart_toStartOf="parent" android:layout_marginTop="12dp"/>
+
+    <!-- status card (two columns) -->
+    <LinearLayout
+        android:id="@+id/statusCard"
+        android:layout_width="0dp" android:layout_height="120dp"
+        android:background="@drawable/rounded_button"
+        android:orientation="horizontal"
+        android:padding="12dp"
+        app:layout_constraintTop_toBottomOf="@id/tvEstimation"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="14dp">
+
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:gravity="center">
+            <TextView
+                android:id="@+id/tvQueueNow"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Antrian No.\n0"
+                android:textAlignment="center"/>
+        </LinearLayout>
+
+        <View android:layout_width="1dp" android:layout_height="match_parent" android:background="#aaaaaa"/>
+
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:gravity="center">
+            <TextView android:id="@+id/tvLimit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Limit Pasien\n0/15" android:textAlignment="center"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- floating chat / help button (small) -->
+    <ImageButton
+        android:id="@+id/btnHelp"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:src="@android:drawable/ic_menu_send"
+        android:background="@drawable/rounded_button"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="96dp"
+        android:layout_marginEnd="16dp"/>
+
+    <!-- bottom take queue button -->
+    <Button
+        android:id="@+id/btnTakeQueue"
+        android:layout_width="0dp" android:layout_height="56dp"
+        android:text="Ambil Antrian"
+        android:background="@drawable/rounded_button"
+        android:textColor="@color/bg_white"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
