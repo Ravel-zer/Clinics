@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Clinics</string>
+    <string name="login_title">Login</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="button_login">Login</string>
+    <string name="text_no_account_register">Don\'t have an account? Register here</string>
+    <string name="register_title">Register</string>
+    <string name="hint_name">Name</string>
+    <string name="hint_phone">Phone</string>
+    <string name="button_register">Register</string>
+    <string name="greeting_user">Hello, User!</string>
+    <string name="history">History</string>
+    <string name="notify">Notify</string>
+    <string name="doctor">Doctor</string>
+    <string name="section_antrian">Queue Section</string>
+    <string name="hint_symptoms">Enter your symptoms</string>
+    <string name="estimation_queue">Estimated Queue: 15 min</string>
+    <string name="your_queue_number">Your Queue Number</string>
+    <string name="queue_limit_info">Queue limit: 20 patients</string>
+    <string name="desc_help_button">Help Button</string>
+    <string name="button_take_queue">Take Queue</string>
+    <string name="schedule_title">Schedule</string>
+    <string name="called_queue_placeholder">Currently Calling: A-005</string>
+    <string name="button_call_next">Call Next</string>
+    <string name="avatar_desc">User Avatar</string>
+    <string name="user_name_placeholder">John Doe</string>
+    <string name="option_edit_profile">Edit Profile</string>
+    <string name="option_notifications">Notifications</string>
+    <string name="option_help">Help</string>
+    <string name="menu_home">Home</string>
+    <string name="menu_schedule">Schedule</string>
+    <string name="menu_profile">Profile</string>
+    <string name="queue_closed_message">Antrian sudah ditutup untuk hari ini</string>
+    <string name="schedules_list_placeholder">No schedules available.</string>
+</resources>

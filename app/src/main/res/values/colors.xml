@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Custom Colors -->
+    <color name="blue_primary">#3F51B5</color> <!-- Contoh warna biru utama -->
+    <color name="blue_button">#2196F3</color> <!-- Contoh warna biru untuk tombol -->
+    <color name="bg_white">#FFFFFF</color> <!-- Warna putih untuk background -->
+    <color name="border_gray">#E0E0E0</color> <!-- Warna abu-abu untuk border -->
+    <color name="text_primary">#212121</color> <!-- Warna teks utama -->
+    <color name="text_secondary">#757575</color> <!-- Warna teks sekunder -->
+    <color name="blue_dark">#303F9F</color>
+    <color name="blue_light">#BBDEFB</color>
+    <color name="error_red">#D32F2F</color>
+</resources>
